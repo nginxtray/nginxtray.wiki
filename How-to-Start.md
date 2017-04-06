@@ -1,4 +1,3 @@
-# How to Start
 To use NginxTray, there are few simple steps to do:
 1. Download the last version of NginxTray
 2. Extract the zip
