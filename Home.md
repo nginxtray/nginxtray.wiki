@@ -2,7 +2,7 @@
 
 This software is developed by Visual C# 2010 Express Edition.
 
-It's under GNU GPL v2 License, therefore you can download sources of this project, browsing the SVN Repository.
+It's under GNU GPL v2 License, therefore you can download sources of this project browsing the GIT Repository.
 
 ## How to Start
 
